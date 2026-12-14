@@ -1,10 +1,12 @@
 ### Hi, I'm Jonathan! 🐼
 
-I'm a graduate from the University of Washington who majored in computer science and minored in applied mathematics. My interests span several theoretical and applied disciplines, including computational complexity theory, logic and programming languages, and formal methods.
+I'm a graduate from the University of Washington who majored in computer science and minored in applied mathematics. My interests span several theoretical and applied disciplines, including computational complexity theory, logic and programming languages, and formal methods. I am also interested in various other applications of math across computer science, both in and out of the aforementioned topics.
 
 ### What I'm Up To
 
-As of December 2025, I am working at [Synthego](https://www.synthego.com/) as a Software Engineer! 
+As of December 2025, I am working at [Synthego](https://www.synthego.com/) as a software engineer! 
+
+I've also recently begun to do some independent research on cardinality estimation in databases.
 
 ### How to Reach Me
 
