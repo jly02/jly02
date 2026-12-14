@@ -6,7 +6,7 @@ I'm a graduate from the University of Washington who majored in computer science
 
 As of December 2025, I am working at [Synthego](https://www.synthego.com/) as a software engineer! 
 
-I've also recently begun to do some independent research on cardinality estimation in databases.
+I've also recently begun to do some independent research on cardinality estimation in databases. My focus has been on the tractability of finding certain tight upper bounds given various table statistics.
 
 ### How to Reach Me
 
